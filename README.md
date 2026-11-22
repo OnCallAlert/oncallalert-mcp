@@ -120,6 +120,8 @@ Errors from the server (for example a locked license or missing permission) are 
 - The AI acts with the permissions of the token's user. Prefer a Read token unless you want the AI to change things.
 - Tool results go from your machine to your AI client and its model provider: alert text, names and emails leave your machine that way.
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/oncallalert-oncallalert-mcp-kjc61j?v=8d9676b1875f42bda643dbc3403f0490)](https://m8ven.ai/mcp/oncallalert-oncallalert-mcp-kjc61j?s=readme)
+
 ## License
 
 [MPL-2.0](LICENSE)
