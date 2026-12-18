@@ -69,6 +69,17 @@ Add this to `claude_desktop_config.json`:
 }
 ```
 
+### Codex
+
+Add this to `~/.codex/config.toml`:
+
+```toml
+[mcp_servers.oncallalert]
+command = "oncallalert-mcp"
+args = ["--read-only"]
+env = { ONCALLALERT_URL = "https://oncall.example.com", ONCALLALERT_TOKEN = "your-token" }
+```
+
 ### Cursor and VS Code
 
 Cursor: `~/.cursor/mcp.json` (or `.cursor/mcp.json` in a project). VS Code: `.vscode/mcp.json`, where the top-level key is `servers` instead of `mcpServers`.
@@ -121,6 +132,11 @@ Errors from the server (for example a locked license or missing permission) are 
 - Tool results go from your machine to your AI client and its model provider: alert text, names and emails leave your machine that way.
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/oncallalert-oncallalert-mcp-kjc61j?v=8d9676b1875f42bda643dbc3403f0490)](https://m8ven.ai/mcp/oncallalert-oncallalert-mcp-kjc61j?s=readme)
+
+## Related
+
+- [OnCallAlert](https://oncallalert.dev): self-hosted or cloud on-call alerting. [Docs](https://oncallalert.dev/docs), [MCP docs](https://oncallalert.dev/docs/markdown/mcp.md), [free self-hosted key](https://oncallalert.dev/trial), [status](https://status.oncallalert.dev)
+- [terraform-provider-oncallalert](https://github.com/OnCallAlert/terraform-provider-oncallalert): manage the same server as code ([Registry](https://registry.terraform.io/providers/OnCallAlert/oncallalert/latest))
 
 ## License
 
